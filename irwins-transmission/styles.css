@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; line-height: 1.6; padding-bottom: 64px; font-size: 1.02rem; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; }
+p { margin: 0 0 1em; }
+.wrap { width: min(1140px, 100% - 2.2rem); margin-inline: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.preview-bar { background: #15181c; color: #eef1f3; font-size: .78rem; text-align: center; padding: .4rem .8rem; }
+.site-header { position: sticky; top: 0; z-index: 20; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.nav { display: none; gap: 1.4rem; font-weight: 700; }
+.nav a { text-decoration: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .85rem 1.4rem; font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-size: 1rem; font-family: inherit; transition: background .15s ease, transform .15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.full { width: 100%; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.4rem 0; }
+.stars { color: #e3a008; letter-spacing: .04em; }
+.section { padding: 3.6rem 0; }
+.section-head { max-width: 42rem; margin-bottom: 1.8rem; }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: .65rem .4rem; }
+.hours td { text-align: right; }
+.form { display: grid; gap: .85rem; }
+.form label { display: grid; gap: .3rem; font-weight: 700; font-size: .93rem; }
+.form input, .form select, .form textarea { font: inherit; font-weight: 400; padding: .7rem .8rem; width: 100%; }
+.form-row { display: grid; gap: .85rem; }
+.demo-note { margin: 0; font-size: .85rem; opacity: .8; }
+.form-result { margin: 0; padding: .6rem .8rem; font-size: .92rem; }
+.mobile-call { position: fixed; left: .8rem; right: .8rem; bottom: .8rem; z-index: 30; text-align: center; font-weight: 700; text-decoration: none; padding: .9rem; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.footer-grid { display: grid; gap: 1rem; }
+.footer-grid p { margin: .2rem 0 0; }
+.footer-note { margin-top: 1.5rem; padding-top: 1rem; font-size: .8rem; }
+.footer-note p { margin: 0; }
+.site-footer { padding: 2.4rem 0 1.5rem; font-size: .95rem; }
+@media (min-width: 640px) { .form-row { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) {
+  body { padding-bottom: 0; }
+  .nav { display: flex; }
+  .header-call { display: inline-flex; padding: .6rem 1.1rem; font-size: .92rem; white-space: nowrap; }
+  .mobile-call { display: none; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 899px) { .site-header .header-call { display: none; } }
+
+/* Irwin's Transmission: steel blue and amber, technical grid, squared display font */
+:root { --steel:#23415c; --steel-d:#16293a; --amber:#f0a500; --amber-d:#cc8c00; --bg:#f5f7f9; --ink:#1b2733; --muted:#596775; --line:#d9e0e7; }
+body { font-family: "IBM Plex Sans", system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+h1, h2, h3, .brand-text strong { font-family: "Chakra Petch", system-ui, sans-serif; font-weight: 700; }
+h1 { font-size: clamp(2.4rem, 8vw, 4.4rem); color: var(--steel); }
+h2 { font-size: clamp(1.7rem, 5vw, 2.5rem); color: var(--steel); }
+.site-header { background: #fff; border-bottom: 1px solid var(--line); }
+.brand-mark svg { width: 40px; height: 40px; display: block; }
+.brand-text strong { font-size: 1.2rem; color: var(--steel); }
+.brand-text small { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--amber-d); font-weight: 600; }
+.nav a { color: var(--steel); font-family: "Chakra Petch", sans-serif; }
+.nav a:hover { color: var(--amber-d); }
+.btn { border-radius: 2px; font-family: "Chakra Petch", sans-serif; letter-spacing: .03em; }
+.btn-primary { background: var(--amber); color: #1b2733; }
+.btn-primary:hover { background: var(--amber-d); }
+.btn-secondary { border-color: var(--steel); color: var(--steel); }
+.tag { font-family: "Chakra Petch", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; font-weight: 600; color: var(--amber-d); margin-bottom: .6rem; }
+.tag.light { color: var(--amber); }
+.hero { padding: 2.6rem 0 3rem; background-color: #fff; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 40px 40px; }
+.hero-grid { display: grid; gap: 2rem; align-items: center; }
+.hero-sub { color: var(--muted); font-size: clamp(1.05rem, 2.4vw, 1.2rem); }
+.rating { color: var(--muted); margin: 0; }
+.rating strong { color: var(--ink); }
+.hero-media { position: relative; }
+.hero-media img { width: 100%; aspect-ratio: 4/5; object-fit: cover; max-height: 540px; clip-path: polygon(0 0, 100% 0, 100% 88%, 88% 100%, 0 100%); }
+.hero-media::after { content: ""; position: absolute; right: -10px; top: -10px; width: 70px; height: 70px; border-top: 6px solid var(--amber); border-right: 6px solid var(--amber); }
+.svc-grid { display: grid; gap: 1rem; counter-reset: svc; }
+.svc { background: #fff; border: 1px solid var(--line); padding: 1.4rem; position: relative; }
+.svc::before { counter-increment: svc; content: "0" counter(svc); font-family: "Chakra Petch", sans-serif; font-weight: 700; color: var(--amber); font-size: 1.6rem; }
+.svc p { color: var(--muted); margin: 0; }
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-top: 1.2rem; }
+.photo-pair img { width: 100%; aspect-ratio: 4/5; object-fit: cover; max-height: 420px; }
+.about { background: var(--steel); color: #dbe4ec; padding: 3.6rem 0; }
+.about h2 { color: #fff; }
+.about-grid { display: grid; gap: 1.6rem; align-items: center; }
+.appt { border: 2px solid var(--amber); padding: 1.3rem 1.4rem; display: flex; flex-direction: column; gap: .3rem; }
+.appt strong { font-family: "Chakra Petch", sans-serif; font-size: 1.5rem; color: var(--amber); }
+.area-grid { display: grid; gap: 1.5rem; align-items: center; }
+.phone-card { background: #fff; border: 1px solid var(--line); border-bottom: 6px solid var(--amber); padding: 1.6rem; text-align: center; }
+.phone-card span { font-family: "Chakra Petch", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--muted); }
+.phone-card a { display: block; font-family: "Chakra Petch", sans-serif; font-size: 2.1rem; color: var(--steel); text-decoration: none; font-weight: 700; }
+.contact { background: #fff; padding: 3.6rem 0; border-top: 1px solid var(--line); }
+.contact-grid { display: grid; gap: 1.8rem; }
+.contact a { color: var(--steel); font-weight: 600; }
+.contact-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .6rem; }
+.contact-list li { display: flex; gap: 1rem; }
+.contact-list span { width: 5rem; color: var(--muted); }
+.form { background: var(--bg); padding: 1.4rem; border: 1px solid var(--line); }
+.form input, .form select, .form textarea { border: 1px solid #bdc8d3; border-radius: 2px; background: #fff; }
+.form input:focus, .form select:focus, .form textarea:focus { outline: 3px solid rgba(240,165,0,.3); border-color: var(--amber-d); }
+.form-result { background: #fff4d6; color: #6b4c00; }
+.site-footer { background: var(--steel-d); color: #c5d1dc; }
+.footer-grid strong { font-family: "Chakra Petch", sans-serif; color: #fff; font-size: 1.25rem; }
+.footer-grid a { color: var(--amber); font-weight: 700; text-decoration: none; }
+.footer-note { border-top: 1px solid #26405a; color: #8a9bab; }
+.mobile-call { background: var(--amber); color: #1b2733; border-radius: 2px; }
+@media (min-width: 640px) { .svc-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 900px) { .hero { padding: 4.2rem 0 4.6rem; } .hero-grid { grid-template-columns: 1.15fr .85fr; gap: 3.5rem; } .about-grid, .area-grid, .contact-grid { grid-template-columns: 1.1fr .9fr; gap: 3rem; } }
