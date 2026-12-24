@@ -1,0 +1,110 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; line-height: 1.6; padding-bottom: 64px; font-size: 1.02rem; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; }
+p { margin: 0 0 1em; }
+.wrap { width: min(1140px, 100% - 2.2rem); margin-inline: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.preview-bar { background: #15181c; color: #eef1f3; font-size: .78rem; text-align: center; padding: .4rem .8rem; }
+.site-header { position: sticky; top: 0; z-index: 20; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.nav { display: none; gap: 1.4rem; font-weight: 700; }
+.nav a { text-decoration: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .85rem 1.4rem; font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-size: 1rem; font-family: inherit; transition: background .15s ease, transform .15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.full { width: 100%; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.4rem 0; }
+.stars { color: #e3a008; letter-spacing: .04em; }
+.section { padding: 3.6rem 0; }
+.section-head { max-width: 42rem; margin-bottom: 1.8rem; }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: .65rem .4rem; }
+.hours td { text-align: right; }
+.form { display: grid; gap: .85rem; }
+.form label { display: grid; gap: .3rem; font-weight: 700; font-size: .93rem; }
+.form input, .form select, .form textarea { font: inherit; font-weight: 400; padding: .7rem .8rem; width: 100%; }
+.form-row { display: grid; gap: .85rem; }
+.demo-note { margin: 0; font-size: .85rem; opacity: .8; }
+.form-result { margin: 0; padding: .6rem .8rem; font-size: .92rem; }
+.mobile-call { position: fixed; left: .8rem; right: .8rem; bottom: .8rem; z-index: 30; text-align: center; font-weight: 700; text-decoration: none; padding: .9rem; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.footer-grid { display: grid; gap: 1rem; }
+.footer-grid p { margin: .2rem 0 0; }
+.footer-note { margin-top: 1.5rem; padding-top: 1rem; font-size: .8rem; }
+.footer-note p { margin: 0; }
+.site-footer { padding: 2.4rem 0 1.5rem; font-size: .95rem; }
+@media (min-width: 640px) { .form-row { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) {
+  body { padding-bottom: 0; }
+  .nav { display: flex; }
+  .header-call { display: inline-flex; padding: .6rem 1.1rem; font-size: .92rem; white-space: nowrap; }
+  .mobile-call { display: none; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 899px) { .site-header .header-call { display: none; } }
+
+/* Hermans Garage and Body Shop: barn red, tan and dark brown, slab serif, checker band */
+:root { --red:#8e2a24; --red-d:#6e1f1a; --tan:#efe3cf; --cream:#fbf7f0; --brown:#3a2a22; --ink:#2c241f; --muted:#6b5e54; --line:#e4d8c6; }
+body { font-family: "Roboto", system-ui, sans-serif; color: var(--ink); background: var(--cream); }
+h1, h2, h3 { font-family: "Roboto Slab", Georgia, serif; font-weight: 700; }
+h1 { font-size: clamp(2.2rem, 7.5vw, 3.9rem); color: var(--brown); }
+h2 { font-size: clamp(1.7rem, 5vw, 2.5rem); color: var(--brown); }
+.checker { height: 10px; background: repeating-conic-gradient(var(--brown) 0% 25%, var(--tan) 0% 50%) 0 0 / 20px 20px; }
+.site-header { background: var(--cream); border-bottom: 1px solid var(--line); }
+.brand-badge { width: 44px; height: 44px; background: var(--red); color: #fff; display: grid; place-items: center; font-family: "Roboto Slab", serif; font-weight: 800; font-size: 1.5rem; border-radius: 4px; box-shadow: 3px 3px 0 var(--brown); }
+.brand-text strong { font-family: "Roboto Slab", serif; font-size: 1.2rem; color: var(--brown); }
+.brand-text small { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--red); font-weight: 700; }
+.nav a { color: var(--brown); }
+.nav a:hover { color: var(--red); }
+.btn { border-radius: 4px; }
+.btn-primary { background: var(--red); color: #fff; }
+.btn-primary:hover { background: var(--red-d); }
+.btn-secondary { border-color: var(--brown); color: var(--brown); }
+.tag { text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; font-weight: 700; color: var(--red); margin-bottom: .6rem; }
+.tag.light { color: #f0b7a8; }
+.hero { padding: 2.6rem 0 3rem; background: var(--tan); }
+.hero-grid { display: grid; gap: 2rem; align-items: center; }
+.hero-town { font-family: "Roboto Slab", serif; font-size: 1.3rem; color: var(--red); margin-top: -.4rem; }
+.hero-sub { color: var(--muted); font-size: clamp(1.05rem, 2.4vw, 1.2rem); }
+.rating { color: var(--muted); margin: 0; }
+.rating strong { color: var(--ink); }
+.hero-media img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border: 8px solid #fff; box-shadow: 10px 10px 0 var(--red); }
+.svc-grid { display: grid; gap: 1.1rem; }
+.svc { background: #fff; border: 1px solid var(--line); border-top: 6px solid var(--red); overflow: hidden; padding-bottom: 1.1rem; }
+.svc img { width: 100%; aspect-ratio: 16/10; object-fit: cover; margin-bottom: 1rem; }
+.svc h3, .svc p { padding: 0 1.2rem; }
+.svc p { color: var(--muted); margin: 0; }
+.svc-plain { display: flex; flex-direction: column; justify-content: center; padding-top: 1.4rem; background: var(--brown); border-color: var(--brown); }
+.svc-plain h3 { color: #fff; }
+.svc-plain p { color: #e6d8c8; }
+.svc-icon { margin: 0 1.2rem .6rem; align-self: flex-start; background: #f47920; color: #fff; font-weight: 700; padding: .25rem .6rem; border-radius: 4px; }
+.about { background: var(--brown); color: #ecdfd0; padding: 3.6rem 0; }
+.about h2 { color: #fff; }
+.about-grid { display: grid; gap: 1.6rem; }
+.about-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.about-list li { border: 1px solid #5a463a; padding: .8rem 1rem; font-family: "Roboto Slab", serif; color: #fff; }
+.about-list li::before { content: "\25A0"; color: #d9614f; margin-right: .6rem; font-size: .8rem; }
+.area-grid { display: grid; gap: 1.5rem; align-items: center; }
+.phone-card { background: var(--red); color: #fff; padding: 1.6rem; text-align: center; box-shadow: 8px 8px 0 var(--tan); }
+.phone-card span { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: #f6cfc6; }
+.phone-card a { display: block; font-family: "Roboto Slab", serif; font-size: 2.1rem; color: #fff; text-decoration: none; font-weight: 700; }
+.contact { background: var(--tan); padding: 3.6rem 0; }
+.contact-grid { display: grid; gap: 1.8rem; }
+.contact a { color: var(--red); font-weight: 700; }
+.contact-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .6rem; }
+.contact-list li { display: flex; gap: 1rem; }
+.contact-list span { width: 5rem; color: var(--muted); }
+.form { background: #fff; padding: 1.4rem; border: 1px solid var(--line); }
+.form input, .form select, .form textarea { border: 1px solid #cdbfa9; border-radius: 4px; }
+.form input:focus, .form select:focus, .form textarea:focus { outline: 3px solid rgba(142,42,36,.18); border-color: var(--red); }
+.form-result { background: #f8e4df; color: var(--red-d); }
+.site-footer { background: #261b15; color: #dccdbd; }
+.footer-grid strong { font-family: "Roboto Slab", serif; color: #fff; font-size: 1.2rem; }
+.footer-grid a { color: #f0a08f; font-weight: 700; text-decoration: none; }
+.footer-note { border-top: 1px solid #3d2c23; color: #a3917f; }
+.mobile-call { background: var(--red); color: #fff; border-radius: 4px; }
+@media (min-width: 640px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { .hero { padding: 4.2rem 0 4.8rem; } .hero-grid { grid-template-columns: 1.05fr .95fr; gap: 3.5rem; } .svc-grid { grid-template-columns: repeat(4, 1fr); } .about-grid, .area-grid, .contact-grid { grid-template-columns: 1.1fr .9fr; gap: 3rem; } }
